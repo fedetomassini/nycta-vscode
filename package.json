@@ -1,8 +1,8 @@
 {
 	"name": "nycta-dark",
-	"displayName": "Nycta Dark",
-	"description": "A near-black theme with lavender types, rose keywords, and blue functions. Includes matching colors for the terminal, diffs, and Git decorations.",
-	"version": "1.0.1",
+	"displayName": "Nycta Themes",
+	"description": "Dark and light color themes for Visual Studio Code, with lavender types, rose keywords, and matching terminal and Git colors.",
+	"version": "1.1.0",
 	"publisher": "fedetomassini",
 	"author": {
 		"name": "fedetomassini",
@@ -18,15 +18,15 @@
 	"keywords": [
 		"nycta",
 		"dark theme",
-		"dark",
+		"light theme",
 		"minimal",
-		"near-black",
-		"low contrast"
+		"near-black"
 	],
 	"icon": "assets/icon.png",
 	"files": [
 		"assets/icon.png",
 		"themes/nycta-dark-color-theme.json",
+		"themes/nycta-light-color-theme.json",
 		".github/README.md",
 		".github/CHANGELOG.md",
 		"LICENSE"
@@ -54,6 +54,11 @@
 				"label": "Nycta Dark",
 				"uiTheme": "vs-dark",
 				"path": "./themes/nycta-dark-color-theme.json"
+			},
+			{
+				"label": "Nycta Light",
+				"uiTheme": "vs",
+				"path": "./themes/nycta-light-color-theme.json"
 			}
 		]
 	}

@@ -1,32 +1,32 @@
-# Nycta Dark
+# Nycta Themes
 
-<img src="https://raw.githubusercontent.com/fedetomassini/nycta-vscode/main/assets/icon.png" alt="Nycta's lavender moth" width="112" height="112">
+<img src="https://raw.githubusercontent.com/fedetomassini/nycta-vscode/main/assets/icon.png" alt="Nycta's lavender moth with a crescent moon between its wings" width="112" height="112">
 
-Nycta Dark is a color theme for Visual Studio Code. The editor, sidebar, and terminal share a near-black `#080808` background. Tabs and panels are separated by fine gray borders, leaving the strongest colors for the code itself.
+Nycta Themes includes two color themes for Visual Studio Code. **Nycta Dark** uses a near-black (`#080808`) editor and terminal. **Nycta Light** pairs a warm paper (`#FBF9F6`) editor with a pale lavender-gray sidebar. Both use the same syntax roles, with deeper inks in the light variant.
 
 ## Reading the palette
 
 In a function signature, the name reads blue and the types lavender. Inside the function, pink keywords mark the control flow, green strings stand apart from gray variables, and italic comments recede into the background.
 
-| Syntax | Color |
-| --- | --- |
-| Keywords | Rose `#E896BD` |
-| Functions and methods | Blue `#9EB5EF` |
-| Types and classes | Lavender `#9B96E8` |
-| Strings | Green `#94D7A2` |
-| Numbers and constants | Cyan `#91DCE7` |
-| Properties | Peach `#EFB9A0` |
-| Comments | Gray `#7D7D7D` |
+| Syntax | Nycta Dark | Nycta Light |
+| --- | --- | --- |
+| Keywords | `#E896BD` | `#A02E68` |
+| Functions and methods | `#9EB5EF` | `#37569A` |
+| Types and classes | `#9B96E8` | `#5F439C` |
+| Strings | `#94D7A2` | `#28603D` |
+| Numbers and constants | `#91DCE7` | `#006670` |
+| Properties | `#EFB9A0` | `#85421F` |
+| Comments | `#7D7D7D` | `#625D6B` |
 
 The theme defines both TextMate rules and semantic token colors. The exact highlighting depends on the language extension. Outside the editor, the integrated terminal has a matching ANSI palette, and Git additions, deletions, and modifications use green, red, and peach.
 
 ## Install and select the theme
 
-Nycta Dark requires **VS Code 1.85 or later**. To install a packaged version:
+Nycta Themes requires **VS Code 1.85 or later**. To install a packaged version:
 
 1. Download the `.vsix` attached to a [Nycta release](https://github.com/fedetomassini/nycta-vscode/releases), or build it locally using the command below.
 2. Open the Command Palette and run **Extensions: Install from VSIX…**. Select the downloaded file.
-3. Run **Preferences: Color Theme** and choose **Nycta Dark**.
+3. Run **Preferences: Color Theme** and choose **Nycta Dark** or **Nycta Light**.
 
 To select it from `settings.json` instead:
 
@@ -38,7 +38,7 @@ To select it from `settings.json` instead:
 
 ## Preview or build from source
 
-Open the repository in VS Code and press **F5**. Select **Nycta Dark** in the new Extension Development Host window to preview local changes.
+Open the repository in VS Code and press **F5**. Select either variant in the new Extension Development Host window to preview local changes.
 
 To build an installable `.vsix`, run `npm run package` from the repository root with **Node.js 22 or later**. Node.js is only needed for packaging; the installed extension is a static color theme.
 
