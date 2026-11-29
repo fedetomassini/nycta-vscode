@@ -1,6 +1,6 @@
 # Nycta Themes
 
-<img src="https://raw.githubusercontent.com/fedetomassini/nycta-vscode/main/assets/icon.png" alt="Nycta's lavender moth with a crescent moon between its wings" width="112" height="112">
+<img src="https://raw.githubusercontent.com/fedetomassini/nycta-vscode/main/assets/icon.png?v=1.1.0" alt="Nycta's lavender moth with a crescent moon between its wings" width="112" height="112">
 
 Nycta Themes includes two color themes for Visual Studio Code. **Nycta Dark** uses a near-black (`#080808`) editor and terminal. **Nycta Light** pairs a warm paper (`#FBF9F6`) editor with a pale lavender-gray sidebar. Both use the same syntax roles, with deeper inks in the light variant.
 
