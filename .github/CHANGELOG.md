@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/fedetomassini/nycta-vscode/compare/nycta-vsc-v1.0.1...nycta-vsc-v1.1.0) (2026-11-29)
+
+
+### Features
+
+* add Nycta Light and rename the extension to Nycta Themes ([03aca3d](https://github.com/fedetomassini/nycta-vscode/commit/03aca3dc401183a29ebb5d53f4b8f6bad38af300))
+
 ## [1.0.1](https://github.com/fedetomassini/nycta-vscode/compare/nycta-vsc-v1.0.0...nycta-vsc-v1.0.1) (2026-11-27)
 
 
