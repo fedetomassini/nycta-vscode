@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/fedetomassini/nycta-vscode/compare/nycta-vsc-v1.1.0...nycta-vsc-v1.2.0) (2026-12-01)
+
+
+### Features
+
+* soften Nycta Dark syntax and terminal colors ([f2ac87c](https://github.com/fedetomassini/nycta-vscode/commit/f2ac87c575b2557fdbe21b406f39bd85585a64f1))
+
 ## [1.1.0](https://github.com/fedetomassini/nycta-vscode/compare/nycta-vsc-v1.0.1...nycta-vsc-v1.1.0) (2026-11-29)
 
 
