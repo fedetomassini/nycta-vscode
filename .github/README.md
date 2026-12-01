@@ -10,12 +10,12 @@ In a function signature, the name reads blue and the types lavender. Inside the 
 
 | Syntax | Nycta Dark | Nycta Light |
 | --- | --- | --- |
-| Keywords | `#E896BD` | `#A02E68` |
-| Functions and methods | `#9EB5EF` | `#37569A` |
-| Types and classes | `#9B96E8` | `#5F439C` |
-| Strings | `#94D7A2` | `#28603D` |
-| Numbers and constants | `#91DCE7` | `#006670` |
-| Properties | `#EFB9A0` | `#85421F` |
+| Keywords | `#CA8CA8` | `#A02E68` |
+| Functions and methods | `#90A4CF` | `#37569A` |
+| Types and classes | `#978FCA` | `#5F439C` |
+| Strings | `#88B794` | `#28603D` |
+| Numbers and constants | `#86B5BF` | `#006670` |
+| Properties | `#CBA58F` | `#85421F` |
 | Comments | `#7D7D7D` | `#625D6B` |
 
 The theme defines both TextMate rules and semantic token colors. The exact highlighting depends on the language extension. Outside the editor, the integrated terminal has a matching ANSI palette, and Git additions, deletions, and modifications use green, red, and peach.

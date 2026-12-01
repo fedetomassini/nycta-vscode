@@ -2,7 +2,7 @@
 	"name": "nycta-dark",
 	"displayName": "Nycta Themes",
 	"description": "Dark and light color themes for Visual Studio Code, with lavender types, rose keywords, and matching terminal and Git colors.",
-	"version": "1.1.0",
+	"version": "1.2.0",
 	"publisher": "fedetomassini",
 	"author": {
 		"name": "fedetomassini",
