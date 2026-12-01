@@ -6,7 +6,7 @@ Nycta Themes includes two color themes for Visual Studio Code. **Nycta Dark** us
 
 ## Reading the palette
 
-In a function signature, the name reads blue and the types lavender. Inside the function, pink keywords mark the control flow, green strings stand apart from gray variables, and italic comments recede into the background.
+In both variants, functions are blue, types are violet, and numbers are cyan. Nycta Dark uses muted accents for syntax and nested brackets, with a softer white for bright terminal output. Nycta Light uses darker inks against the paper background.
 
 | Syntax | Nycta Dark | Nycta Light |
 | --- | --- | --- |
@@ -22,26 +22,22 @@ The theme defines both TextMate rules and semantic token colors. The exact highl
 
 ## Install and select the theme
 
-Nycta Themes requires **VS Code 1.85 or later**. To install a packaged version:
+In **VS Code 1.85 or later**, install [Nycta Themes from the Marketplace](https://marketplace.visualstudio.com/items?itemName=fedetomassini.nycta-dark). Then run **Preferences: Color Theme** and choose **Nycta Dark** or **Nycta Light**. If you already have the extension formerly named Nycta Dark, update it in place; the extension ID and your theme selection stay the same.
 
-1. Download the `.vsix` attached to a [Nycta release](https://github.com/fedetomassini/nycta-vscode/releases), or build it locally using the command below.
-2. Open the Command Palette and run **Extensions: Install from VSIX…**. Select the downloaded file.
-3. Run **Preferences: Color Theme** and choose **Nycta Dark** or **Nycta Light**.
+For an offline installation, download the `.vsix` attached to a [Nycta release](https://github.com/fedetomassini/nycta-vscode/releases) and run **Extensions: Install from VSIX…**. The `nycta-dark-` filename is the extension ID's original name; the package includes both variants.
 
-To select it from `settings.json` instead:
+To follow your system appearance automatically, set both preferred themes in `settings.json`:
 
 ```json
 {
-  "workbench.colorTheme": "Nycta Dark"
+  "window.autoDetectColorScheme": true,
+  "workbench.preferredDarkColorTheme": "Nycta Dark",
+  "workbench.preferredLightColorTheme": "Nycta Light"
 }
 ```
 
 ## Preview or build from source
 
-Open the repository in VS Code and press **F5**. Select either variant in the new Extension Development Host window to preview local changes.
-
-To build an installable `.vsix`, run `npm run package` from the repository root with **Node.js 22 or later**. Node.js is only needed for packaging; the installed extension is a static color theme.
-
-The theme is generated from `themes/source/`, where the shared TextMate scopes live next to the values for each variant. Run `npm run build` after editing a source file; `npm run package` does this automatically.
+With **Node.js 22 or later**, run `npm run build` from the repository root. In VS Code, start **Preview Nycta** from **Run and Debug**, then select either theme in the new window. Run `npm run package` to build both themes into one `.vsix`. Node.js is not needed to use the installed themes.
 
 [Changelog](https://github.com/fedetomassini/nycta-vscode/blob/main/.github/CHANGELOG.md) · [Contributing](https://github.com/fedetomassini/nycta-vscode/blob/main/.github/CONTRIBUTING.md) · [MIT license](https://github.com/fedetomassini/nycta-vscode/blob/main/LICENSE)

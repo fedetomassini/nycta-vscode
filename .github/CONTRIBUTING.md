@@ -10,11 +10,18 @@ issues first so examples of the same problem stay together.
    `scopes.json` holds the TextMate scopes shared by every variant;
    `nycta-dark.json` and `nycta-light.json` hold each variant's colors.
    Run `npm run build` to regenerate both theme files in `themes/`.
-2. Press **F5** and select **Nycta Dark** or **Nycta Light** in the Extension Development Host.
+2. From **Run and Debug**, launch **Preview Nycta**. In the new Extension
+   Development Host, run **Preferences: Color Theme** and select the variant
+   you edited. Alternatively, run `code --new-window --extensionDevelopmentPath=. .`
+   from the repository root. After further edits, rebuild and run
+   **Developer: Reload Window** in the preview window.
 3. Try the affected UI state or code snippet with custom color overrides disabled.
    For syntax changes, use **Developer: Inspect Editor Tokens and Scopes** on the
    affected text to see which semantic token or TextMate scope supplies its color.
-4. Run `npm run package` with Node.js 22 or newer to check that the VSIX builds.
+4. For palette changes, check a file with strings, numbers and nested brackets,
+   as well as terminal output and Git decorations. Update the README palette
+   table if a listed color changes.
+5. Run `npm run package` with Node.js 22 or newer to check that the VSIX builds.
 
 ## Open a pull request
 

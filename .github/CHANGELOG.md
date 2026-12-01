@@ -5,7 +5,7 @@
 
 ### Features
 
-* soften Nycta Dark syntax and terminal colors ([f2ac87c](https://github.com/fedetomassini/nycta-vscode/commit/f2ac87c575b2557fdbe21b406f39bd85585a64f1))
+* Nycta Dark now uses softer syntax colors, quieter nested brackets, and a less intense ANSI palette. Bright white terminal output changes from `#FFFFFF` to `#D0CED2`. The editor background, comments, line numbers, and Nycta Light retain their previous colors. ([f2ac87c](https://github.com/fedetomassini/nycta-vscode/commit/f2ac87c575b2557fdbe21b406f39bd85585a64f1))
 
 ## [1.1.0](https://github.com/fedetomassini/nycta-vscode/compare/nycta-vsc-v1.0.1...nycta-vsc-v1.1.0) (2026-11-29)
 
