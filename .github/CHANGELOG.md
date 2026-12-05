@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/fedetomassini/nycta-vscode/compare/nycta-vsc-v1.2.0...nycta-vsc-v1.2.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* ship updated README and changelog in version 1.2.1 ([60c0ac9](https://github.com/fedetomassini/nycta-vscode/commit/60c0ac9ef97429f6668d57bff263f45b8641c350))
+
 ## [1.2.0](https://github.com/fedetomassini/nycta-vscode/compare/nycta-vsc-v1.1.0...nycta-vsc-v1.2.0) (2026-12-01)
 
 
