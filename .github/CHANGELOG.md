@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.2 (2026-12-12)
+
+- Added **Nycta Dark Borderless** and **Nycta Light Borderless**. Each keeps the syntax and terminal colors of its original theme and removes layout dividers, including outlines around connected tabs and floating panels in VS Code's modern UI. The original themes and your current theme selection are unchanged.
+
 ## [1.2.1](https://github.com/fedetomassini/nycta-vscode/compare/nycta-vsc-v1.2.0...nycta-vsc-v1.2.1) (2026-12-03)
 
 

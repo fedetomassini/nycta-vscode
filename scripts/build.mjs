@@ -11,6 +11,23 @@ const variants = fs.readdirSync(sourceDir).filter((entry) => entry.endsWith(".js
 
 if (!variants.length) throw new Error("no theme variants found in themes/source");
 
+// Remove layout dividers only; focus, diagnostics and control outlines convey state.
+const layoutBorders = [
+  "window.activeBorder", "window.inactiveBorder", "titleBar.border",
+  "activityBar.border", "sideBar.border", "sideBarActivityBarTop.border",
+  "sideBarSectionHeader.border", "auxiliaryBar.border", "auxiliaryBarSectionHeader.border",
+  "editorGroup.border", "editorGroupHeader.border", "editorGroupHeader.tabsBorder",
+  "tab.border", "tab.lastPinnedBorder", "editorStickyScroll.border",
+  "panel.border", "panelSection.border", "panelSectionHeader.border",
+  "terminal.border", "statusBar.border", "statusBar.noFolderBorder",
+  "statusBar.debuggingBorder", "diffEditor.border", "notebook.cellBorderColor",
+  // Modern UI draws separate outlines around floating surfaces and connected tabs.
+  "surface.border", "editor.border", "modernPanel.border",
+  "modernActivityBar.border", "modernSideBar.border",
+  "panelTitle.connectedTabsBorder", "sideBarTitle.connectedTabsBorder",
+];
+const borderlessColors = Object.fromEntries(layoutBorders.map((key) => [key, "#00000000"]));
+
 for (const variant of variants) {
   const values = JSON.parse(fs.readFileSync(path.join(sourceDir, variant), "utf8"));
   if (!Object.keys(values.colors).length) throw new Error(`${variant}: colors is empty`);
@@ -37,4 +54,14 @@ for (const variant of variants) {
   const output = path.join(root, "themes", `${path.basename(variant, ".json")}-color-theme.json`);
   fs.writeFileSync(output, JSON.stringify(theme, null, 2) + "\n");
   console.log(`${path.basename(output)}: ${Object.keys(theme.colors).length} colors, ${tokenColors.length} token rules, ${Object.keys(theme.semanticTokenColors).length} semantic tokens`);
+
+  const borderless = {
+    $schema: values.$schema,
+    name: `${values.name} Borderless`,
+    type: values.type,
+    include: `./${path.basename(output)}`,
+    colors: borderlessColors,
+  };
+  const borderlessFile = `${path.basename(variant, ".json")}-borderless-color-theme.json`;
+  fs.writeFileSync(path.join(root, "themes", borderlessFile), JSON.stringify(borderless, null, 2) + "\n");
 }

@@ -9,7 +9,8 @@ issues first so examples of the same problem stay together.
 1. Open the repository in VS Code and edit the files in `themes/source/`.
    `scopes.json` holds the TextMate scopes shared by every variant;
    `nycta-dark.json` and `nycta-light.json` hold each variant's colors.
-   Run `npm run build` to regenerate both theme files in `themes/`.
+   The shared layout border list in `scripts/build.mjs` defines the Borderless
+   overrides. Run `npm run build` to regenerate all four theme files in `themes/`.
 2. From **Run and Debug**, launch **Preview Nycta**. In the new Extension
    Development Host, run **Preferences: Color Theme** and select the variant
    you edited. Alternatively, run `code --new-window --extensionDevelopmentPath=. .`
@@ -21,7 +22,10 @@ issues first so examples of the same problem stay together.
 4. For palette changes, check a file with strings, numbers and nested brackets,
    as well as terminal output and Git decorations. Update the README palette
    table if a listed color changes.
-5. Run `npm run package` with Node.js 22 or newer to check that the VSIX builds.
+5. For Borderless changes, compare a standard theme with its Borderless variant
+   in the same window. Check adjacent tabs, editor splits and panels, including
+   connected tabs when the modern UI is enabled. Keyboard focus should remain visible.
+6. Run `npm run package` with Node.js 22 or newer to check that the VSIX builds.
 
 ## Open a pull request
 
