@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.3](https://github.com/fedetomassini/nycta-vscode/compare/nycta-vsc-v1.2.2...nycta-vsc-v1.2.3) (2026-12-18)
+
+
+### Features
+
+* add Nycta Playground with theme previews and VS Code color export ([05467e3](https://github.com/fedetomassini/nycta-vscode/commit/05467e375da508161daa2e66e79c602bddd18c98))
+
 ## [1.2.2](https://github.com/fedetomassini/nycta-vscode/compare/nycta-vsc-v1.2.1...nycta-vsc-v1.2.2) (2026-12-12)
 
 - Added **Nycta Dark Borderless** and **Nycta Light Borderless**. Each keeps the syntax and terminal colors of its original theme and removes layout dividers, including outlines around connected tabs and floating panels in VS Code's modern UI. The original themes and your current theme selection are unchanged.
