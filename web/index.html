@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nycta Themes · Playground</title>
+  <link rel="icon" href="./icon.png" />
+  <link rel="stylesheet" href="./globals.css" />
+  <script type="module" src="./src/app.js"></script>
+  <header>
+    <nav>
+      <img src="./icon.png" alt="" width="48" height="48" /><strong>Nycta Themes</strong>
+      <a href="https://github.com/fedetomassini/nycta-vscode" data-icon="git-fork">GitHub</a>
+      <a
+        class="install"
+        href="https://marketplace.visualstudio.com/items?itemName=fedetomassini.nycta-dark"
+        ><img class="logo" src="./icons/vscode.svg" alt="" />Install in VS Code</a
+      >
+    </nav>
+  </header>
+  <main>
+    <h1>Theme playground<span>.</span></h1>
+    <p>Choose a theme, tune its colors and take your palette to VS Code.</p>
+    <section class="controls" aria-label="Preview controls">
+      <div id="themes" role="group" aria-label="Theme"></div>
+      <div id="language" role="group" aria-label="Programming language"></div>
+    </section>
+    <div class="workspace">
+      <section id="editor" aria-label="Editor preview">
+        <div class="titlebar"><i></i><i></i><i></i><span id="title"></span></div>
+        <div class="body">
+          <aside>
+            <div data-icon="files">EXPLORER</div>
+            <b data-icon="chevron-down">NYCTA</b>
+            <div id="files"></div>
+          </aside>
+          <div class="pane">
+            <div class="tabs">
+              <span id="filename"></span
+              ><span><img class="logo" src="./icons/markdown.svg" alt="" />README.md</span>
+            </div>
+            <pre id="code" tabindex="0" aria-label="Code sample"></pre>
+          </div>
+        </div>
+        <div class="status">
+          <span data-icon="git-branch">main</span><span>UTF-8</span><span id="mode"></span>
+        </div>
+      </section>
+      <section class="palette">
+        <div class="row">
+          <h2 data-icon="palette">Palette</h2>
+          <button id="reset" data-icon="rotate-ccw">Reset</button>
+        </div>
+        <div id="colors"></div>
+        <button class="primary" id="export" data-icon="braces">View settings.json</button>
+      </section>
+    </div>
+    <footer data-icon="info">
+      Preview uses TextMate highlighting. Language extensions and semantic tokens may change the
+      result in VS Code. Edits stay in this tab until you reload.
+    </footer>
+  </main>
+  <section id="picker" popover aria-labelledby="picker-title">
+    <div class="row">
+      <h2 id="picker-title"></h2>
+      <button id="dismiss" data-icon="x" aria-label="Close color picker"></button>
+    </div>
+    <div
+      id="plane"
+      role="group"
+      aria-label="Saturation and brightness"
+      tabindex="0"
+      aria-describedby="axes"
+    >
+      <span></span>
+    </div>
+    <div id="axes">← → Saturation &nbsp; ↑ ↓ Brightness</div>
+    <input id="hue" aria-label="Hue" type="range" min="0" max="360" step="1" />
+    <div class="comparison">
+      <div>Original<strong id="original"></strong></div>
+      <div>Current<strong id="current"></strong></div>
+    </div>
+    <div class="row">
+      <button id="restore" data-icon="rotate-ccw">Restore</button>
+      <input id="picker-hex" aria-label="Current hex color" maxlength="7" spellcheck="false" />
+    </div>
+  </section>
+  <dialog aria-labelledby="heading">
+    <div class="row">
+      <h2 id="heading" data-icon="braces">VS Code settings</h2>
+      <button id="close" aria-label="Close" data-icon="x"></button>
+    </div>
+    <p>
+      Install Nycta Themes, then run <b>Preferences: Open User Settings (JSON)</b>. Merge these keys
+      into your settings, keeping any existing customizations. Save to apply.
+    </p>
+    <textarea id="json" readonly spellcheck="false" aria-label="Theme settings JSON"></textarea>
+    <button class="primary" id="copy" data-icon="copy">Copy JSON</button>
+  </dialog>
+</html>

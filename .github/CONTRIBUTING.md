@@ -27,6 +27,25 @@ issues first so examples of the same problem stay together.
    connected tabs when the modern UI is enabled. Keyboard focus should remain visible.
 6. Run `npm run package` with Node.js 22 or newer to check that the VSIX builds.
 
+## Theme playground
+
+Run `npm run build` at the repository root to refresh the theme files. With
+Node.js 22.12 or newer, run `npm ci --prefix web` and `npm --prefix web run dev`.
+The playground uses Shiki to highlight the samples in `web/samples.ts` at build
+time. Restart the preview after changing the samples or themes.
+
+`npm --prefix web run typecheck` checks TypeScript without emitting files.
+`npm --prefix web run build` compiles the static site into `web/dist/`. Serve that
+directory over HTTP. The playground is separate from the VSIX.
+
+### Deploy to GitHub Pages
+
+In **Settings → Pages**, set **Source** to **GitHub Actions**. Once the workflow
+is on `main`, open **Actions → Deploy Nycta Playground → Run workflow** and
+choose `main`. This builds the site from the repository and publishes only
+`web/dist/` to https://fedetomassini.github.io/nycta-vscode/. Run it again
+after theme or playground changes. Marketplace uploads are separate.
+
 ## Open a pull request
 
 Describe the readability problem and what changed. For visual changes, include

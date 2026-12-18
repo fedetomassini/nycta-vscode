@@ -1,0 +1,47 @@
+{
+  "name": "nycta-playground",
+  "displayName": "Nycta Playground",
+  "description": "Preview Nycta Themes across languages, customize syntax and interface colors, and export settings for Visual Studio Code.",
+  "version": "1.2.3",
+  "private": true,
+  "type": "module",
+  "author": {
+    "name": "fedetomassini",
+    "url": "https://github.com/fedetomassini"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "keywords": [
+    "nycta",
+    "vscode",
+    "color themes",
+    "playground",
+    "syntax highlighting"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fedetomassini/nycta-vscode.git",
+    "directory": "web"
+  },
+  "bugs": {
+    "url": "https://github.com/fedetomassini/nycta-vscode/issues"
+  },
+  "homepage": "https://fedetomassini.github.io/nycta-vscode/",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc && node .build/build.js",
+    "dev": "npm run build && vite dist --host 127.0.0.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "@iconify-json/vscode-icons": "^1.2.108",
+    "@types/node": "^22.20.8",
+    "lucide-static": "^1.94.0",
+    "shiki": "4.6.1",
+    "typescript": "^5.9.3",
+    "vite": "8.4.4"
+  }
+}
